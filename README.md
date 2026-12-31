@@ -1,9 +1,32 @@
-A practice project in Python using Tkinter. It is a custom-coded copy of the game Cookie Clicker. All rights belong to the developer of the original game of Coockie Clicker. All Code by me, KrownB-exe.
+# Clicker.py
 
-How to use:
+A simple Cookie Clicker-inspired game written in Python.
 
-Open Clicker.py, use a program of your choice and execute the code.
+## Requirements
+
+- Python 3.10 or newer
+
+## Installation
+
+1. Navigate to the project folder:
+Clicker.py
+
+1. Run the game:
+python Clicker.py
 
 Or:
 
-Go under releases and download the latest version of Clicker.exe (Windows only)
+1. Go to releases and download the latest version of Clicker.exe
+ 
+## Cheats
+
+The game includes a cheat menu for testing purposes.
+
+Example:
+- `cheat_100c` – Adds 100 cookies.
+
+## Disclaimer
+
+This is an unofficial fan-made project inspired by Cookie Clicker.
+
+Cookie Clicker and its associated trademarks and assets belong to their respective owners. This project is not affiliated with or endorsed by the original developers.
