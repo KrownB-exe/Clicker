@@ -1,4 +1,4 @@
-# Clicker.py
+# Clicker
 
 A simple Cookie Clicker-inspired game written in Python.
 
